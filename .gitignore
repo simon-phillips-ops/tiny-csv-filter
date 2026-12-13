@@ -1,0 +1,13 @@
+# simon-phillips-ops local ignores (695ad2)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
+.ruff_cache/
+.mypy_cache/
